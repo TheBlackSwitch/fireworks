@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Fireworks</title>
+    <meta name="author" content="theblackswitch">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body data-always-fireworks="" style="width: 100vw; height: 100vw; overflow: hidden; background: #000333; background: linear-gradient(180deg,rgba(13, 13, 59, 1) 0%, rgba(7, 7, 28, 1) 100%); background-attachment: fixed;">
+    <script>
+        window.addEventListener('load', () => {
+            const loading_event = new CustomEvent('loading-finish');
+            document.dispatchEvent(loading_event);
+        });
+    </script>
+    <script src="./fireworks.js"></script>
+</body>
+<html>
